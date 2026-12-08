@@ -23,10 +23,11 @@ export default [
       "@stylistic/list-style": [
         "error",
         {
+          singleLine: { spacing: "never" },
           overrides: {
             "()": { multiLine: { minItems: 0 } },
             "[]": { singleLine: { maxItems: 3 } },
-            "{}": { singleLine: { maxItems: 3 } },
+            "{}": { singleLine: { spacing: "always", maxItems: 3 } },
           },
         },
       ],
