@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/Lichthagel/eslint-config/compare/v1.1.3...v1.1.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-unicorn to v81 ([#1254](https://github.com/Lichthagel/eslint-config/issues/1254)) ([940d528](https://github.com/Lichthagel/eslint-config/commit/940d528e50fdec8bd699f6451eb6b6674ccb709b))
+
 ## [1.1.3](https://github.com/Lichthagel/eslint-config/compare/v1.1.2...v1.1.3) (2026-11-21)
 
 
